@@ -13,7 +13,7 @@
     "OWNER_NUMBERS": {
       "description": "Comma-separated owner numbers in international format, no + or spaces (e.g. 254712345678,254798765432)",
       "value": "",
-      "required": true
+      "required": false
     },
     "SESSION_ID": {
       "description": "Session string — either a prefixed base64 blob (apexmd~..., trashcore~...) or a short claimable ID (APEX-MD-XXXXXX)",
