@@ -22,7 +22,7 @@
     },
     "PLUGIN_SOURCE_URL": {
       "description": "Base URL of the plugin manager service",
-      "value": "https://plugin-manager.drexapp.space",
+      "value": "https://botjzxhuuh7.botforge.drextrash.online",
       "required": false
     },
     "PLUGIN_API_KEY": {
