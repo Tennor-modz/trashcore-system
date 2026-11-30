@@ -27,7 +27,7 @@
     },
     "PLUGIN_API_KEY": {
       "description": "API key for the plugin manager (leave blank if the source doesn't require one)",
-      "value": "",
+      "value": "f432593ac93b76936f31fe3919e3258b8608567f4a92e7070563285ccbc23785",
       "required": false
     },
     "SESSION_API": {
