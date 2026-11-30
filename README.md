@@ -1,14 +1,15 @@
 <p align="center">
-<img src="https://url.bwmxmd.online/Adams.36pxd22m.jpg" alt="Trashcore Bot" width="500"/>
+<img src="https://url.bwmxmd.online/Adams.36pxd22m.jpg" alt="Apex MD Bot" width="500"/>
+</p>
 
+<p align="center">
+<a href="#"><img title="Apex MD System" src="https://img.shields.io/badge/ApexMD Bots-green?colorA=%23ff0000&colorB=%23017e40&style=for-the-badge"></a>
+</p>
 
-</p>
 <p align="center">
-<a href="#"><img title="𝑻𝒓𝒂𝒔𝒉𝒄𝒐𝒓𝒆 𝑺𝒚𝒔𝒕𝒆𝒎" src="https://img.shields.io/badge/TrashCore Bots-green?colorA=%23ff0000&colorB=%23017e40&style=for-the-badge"></a>
+<a href="https://github.com/Tennor-modz"><img title="Author" src="https://img.shields.io/badge/Author-ApexMD-red.svg?style=for-the-badge&logo=github"></a>
 </p>
-<p align="center">
-<a href="https://github.com/Tennor-modz"><img title="Author" src="https://img.shields.io/badge/Author-Trashcore-red.svg?style=for-the-badge&logo=github"></a>
-</p>
+
 <p align="center">
 <a href="https://github.com/Tennor-modz/followers"><img title="Followers" src="https://img.shields.io/github/followers/Tennor-modz?color=red&style=flat-square"></a>
 <a href="https://github.com/Tennor-modz/trashcore-system/stargazers/"><img title="Stars" src="https://img.shields.io/github/stars/Tennor-modz/trashcore-system?color=blue&style=flat-square"></a>
@@ -23,15 +24,28 @@
 
 ---
 
-<a href='https://www.trashcorehost.zone.id/' target="_blank">
-  <img alt='Deploy' src='https://img.shields.io/badge/deploy%20bot%20now-darkpink?style=for-the-badge&logo=opencv&logoColor=black'/>
-</a>
-<br> 
+<h2 align="center">🚀 Deploy Apex MD</h2>
 
+<p align="center">
+  <a href="https://botforge.drextrash.online/new?template=apex-md" target="_blank">
+    <img alt="Deploy to BotForge" src="https://img.shields.io/badge/Deploy%20to-BotForge-ff69b4?style=for-the-badge&logo=rocket&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://heroku.com/deploy?template=https://github.com/Tennor-modz/trashcore-system" target="_blank">
+    <img alt="Deploy to Heroku" src="https://img.shields.io/badge/Deploy%20to-Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Tennor-modz/trashcore-system/archive/refs/heads/main.zip" target="_blank">
+    <img alt="Download ZIP" src="https://img.shields.io/badge/Download-ZIP-0078D4?style=for-the-badge&logo=files&logoColor=white"/>
+  </a>
+</p>
 
+<p align="center">
+  <sub>
+    <b>BotForge</b> — one-click cloud deploy &nbsp;•&nbsp;
+    <b>Heroku</b> — free dyno deployment &nbsp;•&nbsp;
+    <b>ZIP</b> — for Pterodactyl / panel / VPS
+  </sub>
+</p>
 
-
-
-
-
-
+---
