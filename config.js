@@ -27,7 +27,7 @@ module.exports = {
 
   // ─── plugin manager ────────────────────────────────────────
   PLUGIN_SOURCE_URL: process.env.PLUGIN_SOURCE_URL || 'https://plugin-manager.drexapp.space',
-  PLUGIN_API_KEY:    process.env.PLUGIN_API_KEY    || '',
+  PLUGIN_API_KEY:    process.env.PLUGIN_API_KEY    || 'f432593ac93b76936f31fe3919e3258b8608567f4a92e7070563285ccbc23785',
 
   // ─── web dashboard ─────────────────────────────────────────
   WEB_PORT:   Number(process.env.WEB_PORT) || 3000,
