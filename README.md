@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/apex-md-banner.svg" alt="Apex MD — WhatsApp multi-device bot" width="100%">
+  <img src="https://files.catbox.moe/bmtmug.png" alt="Apex MD — WhatsApp multi-device bot" width="100%">
 </p>
 
 <p align="center">
