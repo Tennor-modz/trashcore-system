@@ -9,6 +9,10 @@
 //    • validates the blob before writing creds.json
 //    • pairing code no longer passes a custom string (this baileys
 //      fork echoes it back instead of generating a real code)
+//
+//  Web dashboard
+//    • Express status page on WEB_PORT (default 3000)
+//    • live bot uptime, VPS stats, deployment date, creator
 // ============================================================
 
 const fs        = require('fs');
@@ -28,12 +32,16 @@ const { loadPlugins, watchPlugins, plugins } = require('./pluginStore');
 const { initDatabase }                        = require('./database');
 const { logMessage }                           = require('./database/logger');
 const { installSessionGuard }                  = require('./session-guard');
+const { startWebServer }                       = require('./web/server');
 const config                                   = require('./config');
 const settings                                 = require('./bot/settings');
 const handlers                                 = require('./bot/handlers');
 
 global.botStartTime = Date.now();
-let dbReady      = false;
+global.botNumber    = null;
+global.pluginCount  = 0;
+
+let dbReady        = false;
 let pluginsWatching = false;
 
 // ─── console logger ──────────────────────────────────────────
@@ -244,6 +252,8 @@ async function starttrashcore() {
     pluginsWatching = true;
   }
   logOk(`Loaded ${plugins.size} plugins`);
+  global.pluginCount = plugins.size;
+
   const { state, saveCreds } = await useMultiFileAuthState('./session');
   const { version }          = await fetchLatestBaileysVersion();
 
@@ -301,6 +311,7 @@ async function starttrashcore() {
 
     if (connection === 'open') {
       const botNumber = normalizeNumber(trashcore.user.id);
+      global.botNumber = botNumber;
 
       if (!dbReady) {
         await initDatabase();
@@ -408,4 +419,7 @@ async function sessionID() {
   }
 }
 
+// ─── boot ────────────────────────────────────────────────────
+// Start the status page immediately — independent of WhatsApp state
+startWebServer(config.WEB_PORT || 3000);
 sessionID();
