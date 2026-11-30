@@ -1,54 +1,39 @@
 {
-    "name": "Trash-Core",
-    "description": "A whatsApp bot based on Baileysjs linrary (Ts+Js) with Multi Device support",
+    "name": "Apex MD",
+    "description": "A WhatsApp bot based on Baileysjs library (Ts+Js) with Multi Device support",
     "repository": "https://github.com/anonphoenix007/CH13",
     "logo": "https://telegra.ph/file/7aa528767ed96ddc17bc2.jpg",
     "keywords": ["nodejs", "bot", "whatsapp bot", "whatsapp automation", "multi device"],
     "env": {
-    "OWNER_NAME": {
-      "description": "enter your owner name here",
-      "value": "Trashcore",
-      "required": true
-    },
-    "BOT_PREFIX": {
-      "description": "Put your bot prefix of desire here",
+    "PREFIX": {
+      "description": "Bot command prefix (e.g. . / ! / #)",
       "value": ".",
       "required": false
     },
-   "ANTIDELETE": {
-      "description": "type true if you want your bot to detect deleted messages in your dm if else type false",
-      "value": "true",
-      "required": false
-    },
- "AUTO_TYPE": {
-      "description": "type true if you want your bot to show fake typing in your chats  if else type false",
-      "value": "true",
-      "required": false
-    },
-"AUTO_RECORD": {
-      "description": "type true if you want your bot to show fake recording in your chat if else type false",
-      "value": "false",
-      "required": false
-    },
-   "AUTO_STATUS": {
-      "description": "type true if you want bot to view status if else type false",
-      "value": "true",
-      "required": false
-    },
-    "PACK_NAME": {
-      "description": "type your sticker pack name here",
-      "value": "Trashcore pack",
-      "required": false
-    },
-    "AUTHOR": {
-      "description": "type your author sticker name here",
-      "value": "Trashcore",
-      "required": false
+    "OWNER_NUMBERS": {
+      "description": "Comma-separated owner numbers in international format, no + or spaces (e.g. 254712345678,254798765432)",
+      "value": "",
+      "required": true
     },
     "SESSION_ID": {
-      "description": "put your session ID here",
-      "value": "trashcore~",
+      "description": "Session string — either a prefixed base64 blob (apexmd~..., trashcore~...) or a short claimable ID (APEX-MD-XXXXXX)",
+      "value": "",
       "required": true
+    },
+    "PLUGIN_SOURCE_URL": {
+      "description": "Base URL of the plugin manager service",
+      "value": "https://plugin-manager.drexapp.space",
+      "required": false
+    },
+    "PLUGIN_API_KEY": {
+      "description": "API key for the plugin manager (leave blank if the source doesn't require one)",
+      "value": "",
+      "required": false
+    },
+    "SESSION_API": {
+      "description": "Base URL of the pairing site used to claim short APEX-MD-XXXX session IDs",
+      "value": "https://pairing.drexapp.space",
+      "required": false
     }
     },
     "buildpacks": [
@@ -62,4 +47,4 @@
       "url": "https://github.com/clhuang/heroku-buildpack-webp-binaries.git"
           }
      ]
-} 
+}
