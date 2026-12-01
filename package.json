@@ -15,7 +15,7 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "@mdsockets/baileys": "4.2.8",
+    "@mdsockets/baileys": "4.2.9",
     "api-dylux": "^1.8.6",
     "axios": "^1.21.1",
     "better-sqlite3": "^13.2.0",
